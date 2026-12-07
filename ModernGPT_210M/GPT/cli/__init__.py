@@ -1,0 +1,1 @@
+"""ModernGPT cli subpackage."""
